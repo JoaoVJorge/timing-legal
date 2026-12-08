@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timing — documentos legais</title>
-<meta name="description" content="Política de Privacidade e exclusão de conta do aplicativo Timing.">
+<title>Timing — focus timer and study planner</title>
+<link rel="icon" href="icon.png">
+<meta name="description" content="Timing is a focus timer and study planner with a weekly schedule that can optionally be sent to your Google Calendar.">
 <style>
 :root {
   color-scheme: light dark;
@@ -82,6 +83,8 @@ code {
   font-size: 0.9em;
 }
 
+.logo { display: block; width: 64px; height: 64px; margin: 0 0 16px; }
+
 footer {
   margin-top: 64px;
   padding-top: 24px;
@@ -94,19 +97,77 @@ footer {
 <body>
 <main>
 <header>
-  <p class="app">Timing</p>
-  <h1>Documentos do aplicativo</h1>
-  <p class="effective">Termos, privacidade e exclusão de conta / Terms, privacy and account deletion</p>
+  <img class="logo" src="icon.png" alt="Timing app icon" width="64" height="64">
+  <h1>Timing</h1>
+  <p class="effective">A focus timer and study planner for Android</p>
+  <ul class="lang">
+    <li><a href="#en-US">English</a></li>
+    <li><a href="#pt-BR" lang="pt-BR">Português</a></li>
+    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+  </ul>
 </header>
 
+<section id="en-US">
+<p>Timing brings focus sessions, routines and personal progress together in one place. You plan what matters, record the time you spend on it and see how consistent you have been.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.moonstone.timing">Get Timing on Google Play</a></p>
+
+<h2>What you can do</h2>
 <ul>
-  <li><a href="terms-of-service.html">Termos de Serviço / Terms of Service</a></li>
-  <li><a href="privacy-policy.html">Política de Privacidade / Privacy Policy</a></li>
-  <li><a href="delete-account.html">Excluir sua conta / Delete your account</a></li>
+  <li>Run focus sessions with breaks and reminders.</li>
+  <li>Organize daily goals and keep track of streaks.</li>
+  <li>Plan a weekly schedule with recurring commitments.</li>
+  <li>Track studying, reading, exercise and hobbies.</li>
+  <li>Review your progress by day, week or month.</li>
+  <li>Create groups and compare progress with friends.</li>
+  <li>Take notes during focus sessions.</li>
 </ul>
 
+<h2>Google Calendar connection (optional)</h2>
+<p>You can connect your Google account on the schedule screen so that the weekly schedule you build in Timing also appears in your primary Google Calendar. Timing works fully without this connection.</p>
+<p>Timing asks for two permissions:</p>
+<ul>
+  <li><code>calendar.events.owned</code>: to create a recurring event for each item in your Timing schedule, update it when you edit the item and delete it when you remove the item.</li>
+  <li><code>calendar.calendars.readonly</code>: to read the identifier and time zone of your primary calendar, so events are created at the right local time.</li>
+</ul>
+<p>The synchronization goes one way, from Timing to Google Calendar. Timing does not import your events and does not change events it did not create. You can disconnect at any time, and Google user data is never sold or used for advertising. Details are in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+</section>
+
+<section class="section" id="pt-BR" lang="pt-BR">
+<h2>Timing em português</h2>
+<p>O Timing é um app de foco e organização de estudos. Ele reúne sessões de foco, rotina e progresso em um só lugar: você planeja o que importa, registra o tempo dedicado e acompanha a sua constância.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.moonstone.timing&amp;hl=pt_BR">Baixe o Timing no Google Play</a></p>
+
+<h3>O que dá para fazer</h3>
+<ul>
+  <li>Criar sessões de foco com pausas e lembretes.</li>
+  <li>Organizar metas diárias e acompanhar sequências.</li>
+  <li>Planejar uma agenda semanal com compromissos recorrentes.</li>
+  <li>Registrar estudos, leituras, exercícios e hobbies.</li>
+  <li>Consultar o progresso por dia, semana ou mês.</li>
+  <li>Criar grupos e comparar a evolução com amigos.</li>
+  <li>Fazer anotações durante as sessões.</li>
+</ul>
+
+<h3>Conexão com o Google Agenda (opcional)</h3>
+<p>Na tela da agenda, você pode conectar sua conta Google para que os horários semanais criados no Timing apareçam também no seu Google Agenda principal. O app funciona por completo sem essa conexão.</p>
+<ul>
+  <li><code>calendar.events.owned</code>: criar um evento recorrente para cada horário da agenda do Timing, atualizá-lo quando você o edita e excluí-lo quando você o remove.</li>
+  <li><code>calendar.calendars.readonly</code>: ler o identificador e o fuso horário do calendário principal, para criar os eventos no horário certo.</li>
+</ul>
+<p>A sincronização vai só do Timing para o Google Agenda. O Timing não importa seus eventos nem altera eventos que não criou. Você pode desconectar quando quiser, e dados do Google nunca são vendidos nem usados para publicidade.</p>
+</section>
+
+<section class="section">
+<h2>Documents / Documentos</h2>
+<ul>
+  <li><a href="privacy-policy.html">Privacy Policy / Política de Privacidade</a></li>
+  <li><a href="terms-of-service.html">Terms of Service / Termos de Serviço</a></li>
+  <li><a href="delete-account.html">Delete your account / Excluir sua conta</a></li>
+</ul>
+</section>
+
 <footer>
-  <p>Contato / Contact: <a href="mailto:joaovictorjorgealmeidabenevide@gmail.com">joaovictorjorgealmeidabenevide@gmail.com</a></p>
+  <p>Contact / Contato: <a href="mailto:joaovictorjorgealmeidabenevide@gmail.com">joaovictorjorgealmeidabenevide@gmail.com</a></p>
 </footer>
 </main>
 </body>
